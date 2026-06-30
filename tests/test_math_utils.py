@@ -31,3 +31,10 @@ def test_is_even(n, expected):
 def test_safe_divide():
     assert safe_divide(8, 2) == 4
     assert safe_divide(1, 0, fallback="err") == "err"
+
+
+def test_subtract():
+    from skills_sample import subtract
+
+    assert subtract(5, 3) == 2
+    assert subtract(0, 4) == -4
