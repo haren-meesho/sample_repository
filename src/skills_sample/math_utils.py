@@ -8,6 +8,11 @@ def multiply(a, b):
     return a * b
 
 
+def subtract(a, b):
+    """Return a minus b."""
+    return a - b
+
+
 def divide(a, b):
     """Divide a by b. Raises ValueError on division by zero."""
     if b == 0:
